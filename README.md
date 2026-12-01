@@ -87,4 +87,4 @@ Optional backend tests skip when their dependencies or devices are unavailable. 
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The release owner should confirm the license and copyright notice before publishing.
+MIT. See [LICENSE](LICENSE).
