@@ -1,0 +1,53 @@
+# Installation
+
+Use Python 3.10 or newer. Each operating-system release contains the same portable Python source and `py3-none-any` wheel. No platform-specific executable is needed for CPU counting.
+
+## Windows
+
+From PowerShell in the extracted release folder:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install .\dist\lattice_lab-0.2.0-py3-none-any.whl
+.\.venv\Scripts\python.exe -m lattice_lab 10
+```
+
+Use a different installed Python 3.10+ version if necessary. You do not need to activate the environment.
+
+## Linux and macOS
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install dist/lattice_lab-0.2.0-py3-none-any.whl
+.venv/bin/python -m lattice_lab 10
+```
+
+The output should be `317`. Linux distributions that ship `venv` separately may require installation through their normal package manager.
+
+If you cloned the source repository rather than downloading a release, replace the wheel path with `.`.
+
+## Optional NumPy backend
+
+Using the Python interpreter in the new environment, install `numpy` with `-m pip install numpy`. The default backend will use it automatically.
+
+## Optional CUDA backend
+
+Install a CUDA-enabled PyTorch build appropriate for your NVIDIA GPU, driver and operating system using the official [PyTorch installation selector](https://pytorch.org/get-started/locally/). This backend is intended for Windows and Linux. macOS uses the CPU backends; Apple Metal/MPS is not implemented.
+
+Check the installation:
+
+```sh
+python -c "import torch; print(torch.cuda.is_available())"
+python -m lattice_lab 100000 --backend cuda
+```
+
+The first command must print `True`. Run both commands with the same interpreter used to install Lattice Lab and PyTorch. The release bundles do not include PyTorch, CUDA drivers or the NVIDIA toolkit.
+
+## Troubleshooting
+
+- `No module named lattice_lab`: install into the interpreter you're actually running.
+- `CUDA is unavailable`: use `--backend auto` or install a compatible CUDA-enabled PyTorch build.
+- `NumPy backend requires ...`: install NumPy or choose the scalar backend.
+- `radius must be ...`: provide an integer in the documented range.
+
+A clean CPU environment needs no third-party runtime dependencies. The wheel is portable, but release validation was performed on Linux only; Windows and macOS are included in the planned GitHub Actions matrix and are not claimed as verified until that matrix passes.

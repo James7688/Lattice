@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lattice-lab"
+version = "0.2.0"
+description = "Exact integer lattice point counting inside circles."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["geometry", "lattice points", "integer arithmetic"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+numpy = ["numpy>=1.24"]
+cuda = ["torch>=2.2"]
+
+[project.scripts]
+lattice-lab = "lattice_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
