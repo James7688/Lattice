@@ -1,0 +1,1 @@
+a=5000000, b=2500000, count=39269908161817, certified_seconds=0.490226, reference_seconds=1.212306

@@ -2,7 +2,7 @@
 from math import isqrt
 from typing import Literal
 
-from ._geometry import octant_end, reconstruct, validate_radius
+from ._geometry import validate_radius
 
 Backend = Literal["auto", "scalar", "numpy", "cuda", "certified"]
 
@@ -53,6 +53,9 @@ def count(radius: int, *, backend: Backend = "auto") -> int:
     ``auto`` selects NumPy if installed, otherwise the dependency-free backend.
     CUDA is opt-in; requesting an unavailable explicit backend raises an error.
     """
+    if backend == "certified":
+        from .certified import count_certified
+        return count_certified(radius)
     validate_radius(radius)
     if backend == "auto":
         return count_cpu(radius)
@@ -63,7 +66,4 @@ def count(radius: int, *, backend: Backend = "auto") -> int:
         return count_numpy(radius)
     if backend == "cuda":
         return count_gpu(radius)
-    if backend == "certified":
-        from .certified import count_certified
-        return count_certified(radius)
     raise ValueError(f"unknown backend: {backend!r}")

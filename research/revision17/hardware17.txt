@@ -1,0 +1,7 @@
+2026-12-01T13:19:25Z
+Architecture:                            x86_64
+CPU(s):                                  5
+Model name:                              AMD EPYC 9V74 80-Core Processor
+Hypervisor vendor:                       KVM
+g++ (Debian 14.2.0-19) 14.2.0
+Linux 6.18.64 x86_64

@@ -1,6 +1,6 @@
 # Installation
 
-Use Python 3.10 or newer. Each operating-system release contains the same portable Python source and `py3-none-any` wheel. No platform-specific executable is needed for CPU counting.
+Use Python 3.10 or newer. The portable Python source can be installed directly on all three operating systems. If a release bundle provides a `py3-none-any` wheel, that wheel is also portable. No platform-specific executable is needed for CPU counting.
 
 ## Windows
 
@@ -8,7 +8,7 @@ From PowerShell in the extracted release folder:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install .\dist\lattice_lab-0.2.0-py3-none-any.whl
+.\.venv\Scripts\python.exe -m pip install .\dist\lattice_lab-0.3.0-py3-none-any.whl
 .\.venv\Scripts\python.exe -m lattice_lab 10
 ```
 
@@ -18,13 +18,13 @@ Use a different installed Python 3.10+ version if necessary. You do not need to 
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install dist/lattice_lab-0.2.0-py3-none-any.whl
+.venv/bin/python -m pip install dist/lattice_lab-0.3.0-py3-none-any.whl
 .venv/bin/python -m lattice_lab 10
 ```
 
 The output should be `317`. Linux distributions that ship `venv` separately may require installation through their normal package manager.
 
-If you cloned the source repository rather than downloading a release, replace the wheel path with `.`.
+For this repository update, install from the source folder: replace the wheel path with `.`. The separately supplied wheel can be installed by specifying its actual path.
 
 ## Optional NumPy backend
 
@@ -50,4 +50,4 @@ The first command must print `True`. Run both commands with the same interpreter
 - `NumPy backend requires ...`: install NumPy or choose the scalar backend.
 - `radius must be ...`: provide an integer in the documented range.
 
-A clean CPU environment needs no third-party runtime dependencies. The wheel is portable, but release validation was performed on Linux only; Windows and macOS are included in the planned GitHub Actions matrix and are not claimed as verified until that matrix passes.
+A clean CPU environment needs no third-party runtime dependencies. The wheel is portable, but this update was locally tested on Linux. Windows, macOS and physical CUDA still require package-level validation; the GitHub Actions matrix is configured but has not been run for this update.

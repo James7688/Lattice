@@ -1,10 +1,10 @@
 # Research and reproducibility
 
-Lattice Lab is a research prototype for exact disk lattice counting. The underlying problem is a classical one; symmetry and finite differences are established techniques. Our experiments compared several ways of evaluating this particular count, including adaptive affine certificates and native CPU/GPU implementations.
+Lattice Lab is a scientific software project for exact disk and ellipse lattice counting. The underlying problem is a classical one; symmetry and finite differences are established techniques. Our experiments compared several ways of evaluating this particular count, including adaptive affine certificates and native CPU/GPU implementations.
 
 The earlier manuscript recorded a native geometric classification experiment and optimized native CUDA disk-counting experiments on an RTX 3050 Laptop GPU. Those measurements used different executables from this release and cannot be advertised as Python package throughput. In particular, counting a region without visiting each point does not mean that each point was evaluated.
 
-The full private research manuscript and hardware logs should be reviewed for machine-specific paths and publication permissions before they are added to a public repository. They are not bundled automatically.
+The [research companion](../research/README.md) contains revision 1.7 source and data, including ten-trial native comparisons with equal thread counts. Har-Peled’s adapted method was faster than Lattice in those comparisons. The separate manuscript and original Windows archive require review before publication.
 
 ## Reproduce the package results
 

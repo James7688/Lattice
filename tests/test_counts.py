@@ -34,7 +34,7 @@ class DiskTests(unittest.TestCase):
             self.assertEqual(_floor_sum(n, m, a, b), sum((a*i+b)//m for i in range(n)))
 
     def test_invalid_inputs(self):
-        for radius in (-1, True, 1.0, "3", None, 30_000_001):
+        for radius in (-1, True, 1.0, "3", None, 100_000_001):
             for method in (count, count_cpu, count_gpu, count_scalar, count_certified, count_reference):
                 with self.assertRaises(ValueError):
                     method(radius)

@@ -1,0 +1,82 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "tests": {
+    "floor_sum": 1000,
+    "circle": 340
+  },
+  "results": [
+    {
+      "radius": 10000,
+      "exact_count": 314159053,
+      "direct_seconds": 0.000568226999973831,
+      "certified_seconds": 0.0033724289999668144,
+      "speedup": 0.16849190894142543,
+      "certified_blocks": 301,
+      "certified_columns": 6820,
+      "direct_columns": 251,
+      "splits": 336,
+      "numpy_seconds": 0.00010304700003871403
+    },
+    {
+      "radius": 100000,
+      "exact_count": 31415925457,
+      "direct_seconds": 0.006699469000011504,
+      "certified_seconds": 0.01969994600000291,
+      "speedup": 0.34007550071510423,
+      "certified_blocks": 1582,
+      "certified_columns": 70462,
+      "direct_columns": 248,
+      "splits": 1619,
+      "numpy_seconds": 0.0010729549999837218
+    },
+    {
+      "radius": 1000000,
+      "exact_count": 3141592649625,
+      "direct_seconds": 0.06905216899997413,
+      "certified_seconds": 0.10143794900000103,
+      "speedup": 0.6807330952637206,
+      "certified_blocks": 7657,
+      "certified_columns": 706856,
+      "direct_columns": 250,
+      "splits": 7702,
+      "numpy_seconds": 0.025727072999984557
+    },
+    {
+      "radius": 3000000,
+      "exact_count": 28274333873841,
+      "direct_seconds": 0.21306623800001034,
+      "certified_seconds": 0.21696087100002615,
+      "speedup": 0.9820491456267461,
+      "certified_blocks": 15854,
+      "certified_columns": 2120974,
+      "direct_columns": 346,
+      "splits": 15898,
+      "numpy_seconds": 0.043520728999965286
+    },
+    {
+      "radius": 10000000,
+      "exact_count": 314159265350589,
+      "direct_seconds": 0.6918896429999677,
+      "certified_seconds": 0.5256413349999889,
+      "speedup": 1.3162770827373809,
+      "certified_blocks": 36336,
+      "certified_columns": 7070742,
+      "direct_columns": 325,
+      "splits": 36383,
+      "numpy_seconds": 0.1438455350000254
+    },
+    {
+      "radius": 30000000,
+      "exact_count": 2827433388217293,
+      "direct_seconds": 2.1506198260000247,
+      "certified_seconds": 1.165153445000044,
+      "speedup": 1.8457824891896049,
+      "certified_blocks": 74930,
+      "certified_columns": 21213049,
+      "direct_columns": 154,
+      "splits": 74959,
+      "numpy_seconds": 0.4637303180000458
+    }
+  ]
+}

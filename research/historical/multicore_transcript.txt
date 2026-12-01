@@ -1,0 +1,6 @@
+Native C++ multicore quadrant reference, MSVC 19.x (Visual Studio 2022 Build Tools 17.14.21), /O2 /EHsc.
+7 measured trials, 2 warmups; rotating thread configurations; thread creation and joining included.
+r=1000000 count=3141592649625 t1=1.601500 [1.473900,1.830400] t4=0.874100 [0.583300,1.486400] t8=0.689000 [0.574900,0.890500] t12=0.733300 [0.692900,0.918300]
+r=5000000 count=78539816333093 t1=9.056800 [8.291700,9.969400] t4=2.682300 [2.486900,3.934500] t8=2.576600 [2.317000,2.951200] t12=2.681100 [2.293600,2.908300]
+r=30000000 count=2827433388217293 t1=54.836100 [50.204500,60.391400] t4=19.288700 [13.536700,23.163900] t8=19.452200 [14.713900,24.690400] t12=16.977400 [14.852200,20.976700]
+Process exit code 0. Normalized transcription of observed terminal output; not original raw bytes.

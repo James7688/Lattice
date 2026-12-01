@@ -1,0 +1,7 @@
+2026-12-01T18:54:09.7271964+07:00
+NVIDIA GeForce RTX 3050 6GB Laptop GPU, driver 610.88, 6144 MiB, 73 C, SM clock 1492 MHz, memory clock 7001 MHz, power 17.60 W.
+Nsight Compute 2022.3.0: --launch-count 1 --section SpeedOfLight experiment06.exe
+ERR_NVGPUCTRPERM: user lacks permission to access GPU performance counters.
+WARNING: No kernels were profiled.
+profiler_exit=-1
+Normalized excerpt; private paths omitted. Snapshot is not a kernel-specific measurement.

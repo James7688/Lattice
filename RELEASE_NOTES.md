@@ -1,7 +1,7 @@
-# Lattice Lab 0.2.0
+# Lattice Lab v0.3.0
 
-The first portable, documented package release. Count exact integer lattice points inside disks using pure Python, optional NumPy, or the experimental certified-block method. An optional CUDA tensor backend is available on compatible NVIDIA systems.
+Adds exact axis-aligned ellipse counting and an extended dependency-free certified disk backend. The release also includes the research companion for manuscript revision 1.7, with native C++ comparisons, earlier CUDA research, raw measurements and reproduction instructions.
 
-Python 3.10+ is required. The Windows, Linux and macOS archives all contain the portable wheel and source. CPU installation does not require external runtime dependencies.
+The Python API supports disk radii up to 100 million with the explicit certified backend and up to 30 million with other backends. Ellipse semiaxes may be up to 5 million. The 10-billion-radius native result is not a Python package guarantee. The native GPU kernels are standalone research programs, not the optional PyTorch backend.
 
-See the README and installation guide for usage. The release was tested on Linux; Windows and macOS package-level tests still require CI verification. CUDA execution in this package has not been verified on physical GPU hardware. Prior native research benchmarks do not describe this package's speed.
+Linux validation is included. Windows, macOS and physical CUDA package verification remain outstanding. Mathematical novelty and independent replication have not been established.

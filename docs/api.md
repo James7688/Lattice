@@ -1,6 +1,6 @@
 # API reference
 
-All public counting functions return Python `int` values. The radius is an ordinary Python integer, not a float, string or Boolean.
+All public counting functions return Python `int` values. The radius is an ordinary Python integer, not a float, string or Boolean. Standard backends accept 0 through 30,000,000; the explicit `certified` backend accepts 0 through 100,000,000.
 
 ### `count(radius, *, backend="auto") -> int`
 
@@ -17,6 +17,15 @@ Dependency-free exact quadrant summation. Useful as an independent reference for
 ### `count_certified(radius) -> int`
 
 Experimental rational-bound method. It can certify a block without evaluating every height. It does not promise lower wall-clock time than NumPy.
+
+### `count_ellipse(a, b) -> int`
+
+Counts integer points satisfying `b*b*x*x + a*a*y*y <= a*a*b*b`, including the boundary. `a` and `b` are positive integer semiaxes in the range 1 through 5,000,000. The ellipse is centered at the origin and is not rotated. Uses exact Python arithmetic and may take time at large sizes. No optional dependencies or GPU required.
+
+```python
+from lattice_lab import count_ellipse
+assert count_ellipse(3, 2) == 19
+```
 
 ### `count_gpu(radius) -> int`
 

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the relevant version."
+title: "Lattice Lab"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Quy Anh
+version: 0.3.0
+repository-code: "https://github.com/James7688/Lattice"
+license: MIT

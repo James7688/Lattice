@@ -1,0 +1,9 @@
+Retained CUDA source: historical/experiment06.cu
+
+In a configured Windows x64 MSVC developer prompt with a compatible CUDA Toolkit:
+    nvcc -O3 -arch=sm_86 experiment06.cu -o experiment06.exe
+    experiment06.exe
+On Linux with compatible nvcc and host compiler:
+    nvcc -O3 -arch=sm_86 experiment06.cu -o experiment06
+    ./experiment06
+The original Windows tests used CUDA 13.0 and the RTX 3050 (sm_86). This instruction is supplied for replication and has not been tested again in this revision. Adjust architecture for a different GPU.

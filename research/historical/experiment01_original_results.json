@@ -1,0 +1,92 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "gpu": "not available",
+  "results": [
+    {
+      "method": "count_reference",
+      "radius": 500,
+      "count": 785349,
+      "seconds": 0.07358812500001477,
+      "samples": [
+        0.0836350730000106,
+        0.07358812500001477,
+        0.07265816799997538
+      ],
+      "equivalent_grid_positions_per_second": 13616340.951747295
+    },
+    {
+      "method": "count_scalar",
+      "radius": 500,
+      "count": 785349,
+      "seconds": 6.606900001315807e-05,
+      "samples": [
+        6.093000001783366e-05,
+        0.00010041599998089623,
+        6.606900001315807e-05
+      ],
+      "equivalent_grid_positions_per_second": 15165977989.684193
+    },
+    {
+      "method": "count_cpu",
+      "radius": 500,
+      "count": 785349,
+      "seconds": 0.0001215769999873828,
+      "samples": [
+        0.0001215769999873828,
+        0.00014961499999799344,
+        6.402500000035616e-05
+      ],
+      "equivalent_grid_positions_per_second": 8241698677.414207
+    },
+    {
+      "method": "count_scalar",
+      "radius": 10000,
+      "count": 314159053,
+      "seconds": 0.0008224030000008042,
+      "samples": [
+        0.0008224030000008042,
+        0.0008040380000124969,
+        0.002633502999998427
+      ],
+      "equivalent_grid_positions_per_second": 486428187883.0802
+    },
+    {
+      "method": "count_cpu",
+      "radius": 10000,
+      "count": 314159053,
+      "seconds": 9.774499997661223e-05,
+      "samples": [
+        9.774499997661223e-05,
+        8.925899999212561e-05,
+        0.00047770200001195917
+      ],
+      "equivalent_grid_positions_per_second": 4092690174389.676
+    },
+    {
+      "method": "count_scalar",
+      "radius": 1000000,
+      "count": 3141592649625,
+      "seconds": 0.11802262899999505,
+      "samples": [
+        0.12111200900000085,
+        0.11802262899999505,
+        0.1046410830000184
+      ],
+      "equivalent_grid_positions_per_second": 33891839504788.254
+    },
+    {
+      "method": "count_cpu",
+      "radius": 1000000,
+      "count": 3141592649625,
+      "seconds": 0.019655630999977802,
+      "samples": [
+        0.025248096999973768,
+        0.019655630999977802,
+        0.017820481999990534
+      ],
+      "equivalent_grid_positions_per_second": 203504227363930.34
+    }
+  ]
+}

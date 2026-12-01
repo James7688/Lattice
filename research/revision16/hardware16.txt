@@ -1,0 +1,4 @@
+Architecture:                            x86_64
+CPU(s):                                  5
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+Python 3.13.5

@@ -1,0 +1,19 @@
+test_invalid_radius (test_cli.CliTests.test_invalid_radius) ... ok
+test_json (test_cli.CliTests.test_json) ... ok
+test_against_definition (test_counts.DiskTests.test_against_definition) ... ok
+test_certified_random_radii (test_counts.DiskTests.test_certified_random_radii) ... ok
+test_floor_sum (test_counts.DiskTests.test_floor_sum) ... ok
+test_invalid_inputs (test_counts.DiskTests.test_invalid_inputs) ... ok
+test_known_counts (test_counts.DiskTests.test_known_counts) ... ok
+test_numpy (test_counts.DiskTests.test_numpy) ... skipped 'NumPy is optional'
+test_tensor_and_cuda (test_counts.DiskTests.test_tensor_and_cuda) ... skipped 'PyTorch is optional'
+test_circle_identity (test_ellipse.EllipseTests.test_circle_identity) ... ok
+test_definition (test_ellipse.EllipseTests.test_definition) ... ok
+test_large_certified_disk (test_ellipse.EllipseTests.test_large_certified_disk) ... ok
+test_limits (test_ellipse.EllipseTests.test_limits) ... ok
+test_random_and_swapped_axes (test_ellipse.EllipseTests.test_random_and_swapped_axes) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.899s
+
+OK (skipped=2)

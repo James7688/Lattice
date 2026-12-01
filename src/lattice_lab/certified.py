@@ -1,7 +1,9 @@
 """Experimental exact counting with rational affine bounds on circle arcs."""
 from math import isqrt
 
-from ._geometry import octant_end, reconstruct, validate_radius
+from ._geometry import octant_end, reconstruct
+
+MAX_CERTIFIED_RADIUS = 100_000_000
 
 
 def _floor_sum(length: int, modulus: int, slope: int, intercept: int) -> int:
@@ -54,7 +56,8 @@ def _cube_root(value: int) -> int:
 
 def count_certified(radius: int) -> int:
     """Exact research backend; fewer arc samples, but not always faster in Python."""
-    validate_radius(radius)
+    if type(radius) is not int or not 0 <= radius <= MAX_CERTIFIED_RADIUS:
+        raise ValueError(f"certified radius must be an integer from 0 to {MAX_CERTIFIED_RADIUS:,}")
     if radius == 0:
         return 1
     diagonal = octant_end(radius)
